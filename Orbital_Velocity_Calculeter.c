@@ -45,7 +45,7 @@ int main(){
     scanf("%d",&massOfPlanet);*/  //quick fix
 
     printf("%e",massOfPlanet);
-
+ 
     
 
 
