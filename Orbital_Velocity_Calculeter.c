@@ -142,7 +142,9 @@ printf("The orbital velocity at %s is: %.2f m/s\n", planetName, math);
 
 
 
-
+printf("\nPress Enter to exit...");
+getchar();
+getchar();
  return 0;
  //End
 }
