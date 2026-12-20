@@ -10,7 +10,8 @@ int main(){
 
     float massOfPlanet; // mass of planet store in it
     float radiusFromCenterOfPlanet; // radius of planet stores here
-
+    char selectedLetter;
+    const char *planetName;
      // the masses of all planet  km
      double murcuryMass = 0.33e24;
      double venusMass = 4.87e24;
@@ -36,15 +37,104 @@ int main(){
 
     // logic section
 
+   
     //Asking data
+    printf("Enter planet (Mercury=m, Venus=v, Earth=e, Mars=r, Jupiter=j, Saturn=s, Uranus=u, Neptune=n)");
+    scanf("%c",&selectedLetter);
 
-    printf("Enter the name of the planet of orbit by (m for murcury,and aswell)");
-    scanf("%d",&massOfPlanet,&radiusFromCenterOfPlanet);
+  // FUNCTIONS
+
+   //murcury
+    if (selectedLetter == 'm')
+    {
+        massOfPlanet = murcuryMass;
+        radiusFromCenterOfPlanet = murcuryRadius;
+        planetName = "Mercury";
+    }
+    //venus
+    else if (selectedLetter == 'v')
+    {
+        massOfPlanet = venusMass;
+        radiusFromCenterOfPlanet = venusRadius;
+        planetName = "Venus";
+    }
+    //earth
+    else if (selectedLetter == 'e')
+    {
+        massOfPlanet = earthMass;
+        radiusFromCenterOfPlanet = earthRadius;
+        planetName = "Earth";
+    }
+    //marse
+    else if (selectedLetter == 'r')
+    {
+        massOfPlanet = marseMass;
+        radiusFromCenterOfPlanet = marseRadius;
+        planetName = "Mars";
+    }
+    //jupiter
+    else if (selectedLetter == 'j')
+    {
+        massOfPlanet = jupiterMass;
+        radiusFromCenterOfPlanet = jupiterRadius;
+        planetName = "Jupiter";
+    }
+    //satern
+    else if (selectedLetter == 's')
+    {
+        massOfPlanet = saternMass;
+        radiusFromCenterOfPlanet = saternRadius;
+        planetName = "Saturn";
+    }
+    //urenus
+    else if (selectedLetter == 'u')
+    {
+        massOfPlanet = urenusMass;
+        radiusFromCenterOfPlanet = urenusRadius;
+        planetName = "Uranus";
+    }
+    //neptune
+    else if (selectedLetter == 'n')
+    {
+        massOfPlanet = neptuneMass;
+        radiusFromCenterOfPlanet = neptuneRadius;
+        planetName = "Neptune";
+    }
+    //one final else
+    else
+    {
+        printf("Unknown planet '%c'\n", selectedLetter);
+        return 1;   // or set defaults, or ask again
+    }
+
+//other
+//   if (selectedLetter == '')
+//   {
+//     massOfPlanet = 102e24;
+//     radiusFromCenterOfPlanet = 24622;
+//   }
+//  else
+// {
+//     printf("Unknown planet '%c'\n", selectedLetter);
+//     return 1;   // or set defaults, or ask again
+// }
+  
+  
+
+
+
+// printf("mass = %g kg, radius = %g km\n", massOfPlanet, radiusFromCenterOfPlanet);    //test2
+
+//real math
+
+
+// formula = v= rootgm/r
+
+float math = sqrt(grivitationalonstent*massOfPlanet /(radiusFromCenterOfPlanet * 1000.0));
+
+printf("The orbital velocity at %s is: %.2f m/s\n", planetName, math);   
+
     
-   /* printf("Enter the name of the planet of orbit by (m for murcury,and aswell)");
-    scanf("%d",&massOfPlanet);*/  //quick fix
-
-    printf("%e",massOfPlanet);
  
     
 
