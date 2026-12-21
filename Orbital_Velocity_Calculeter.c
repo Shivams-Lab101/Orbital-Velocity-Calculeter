@@ -1,6 +1,8 @@
 #include <stdio.h>
 #include <math.h>
 
+
+// start
 int main(){
 
     // varibles decleration & data
@@ -120,9 +122,6 @@ int main(){
 // }
   
   
-
-
-
 // printf("mass = %g kg, radius = %g km\n", massOfPlanet, radiusFromCenterOfPlanet);    //test2
 
 //real math
@@ -135,13 +134,6 @@ float math = sqrt(grivitationalonstent*massOfPlanet /(radiusFromCenterOfPlanet *
 printf("The orbital velocity at %s is: %.2f m/s\n", planetName, math);   
 
     
- 
-    
-
-
-
-
-
 printf("\nPress Enter to exit...");
 getchar();
 getchar();
