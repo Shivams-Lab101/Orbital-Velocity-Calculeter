@@ -1,4 +1,3 @@
-Here is the updated **README.md** tailored to match your exact style, developer branding (**Shivam’s Lab**), repository link, formula, and your actual compiled executable (`a.exe` / `main.c`).
 
 ```markdown
 # 🛰️ Orbital Velocity Calculator
